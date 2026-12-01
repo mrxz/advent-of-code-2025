@@ -1,2 +1,2 @@
-# advent-of-code-2024
-My solutions for Advent of Code 2024
+# advent-of-code-2025
+My solutions for Advent of Code 2025
